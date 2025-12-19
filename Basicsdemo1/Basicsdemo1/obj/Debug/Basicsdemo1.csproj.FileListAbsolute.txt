@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\bin\Debug\Basicsdemo1.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\bin\Debug\Basicsdemo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\bin\Debug\Basicsdemo1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\obj\Debug\Basicsdemo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\obj\Debug\Basicsdemo1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Basicsdemo1\Basicsdemo1\obj\Debug\Basicsdemo1.csprojResolveAssemblyReference.cache

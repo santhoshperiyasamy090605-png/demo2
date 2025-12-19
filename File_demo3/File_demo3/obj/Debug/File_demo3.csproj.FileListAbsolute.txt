@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\File_demo3\File_demo3\bin\Debug\File_demo3.exe.config
+C:\Users\ELCOT\documents\visual studio 2012\Projects\File_demo3\File_demo3\obj\Debug\File_demo3.csprojResolveAssemblyReference.cache
+C:\Users\ELCOT\documents\visual studio 2012\Projects\File_demo3\File_demo3\bin\Debug\File_demo3.exe
+C:\Users\ELCOT\documents\visual studio 2012\Projects\File_demo3\File_demo3\bin\Debug\File_demo3.pdb
+C:\Users\ELCOT\documents\visual studio 2012\Projects\File_demo3\File_demo3\obj\Debug\File_demo3.exe
+C:\Users\ELCOT\documents\visual studio 2012\Projects\File_demo3\File_demo3\obj\Debug\File_demo3.pdb

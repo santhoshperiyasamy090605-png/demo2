@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\bin\Debug\Functiondemo.s1Q1.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\bin\Debug\Functiondemo.s1Q1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\bin\Debug\Functiondemo.s1Q1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\obj\Debug\Functiondemo.s1Q1.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\obj\Debug\Functiondemo.s1Q1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Functiondemo.s1Q1\Functiondemo.s1Q1\obj\Debug\Functiondemo.s1Q1.pdb

@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\bin\Debug\add.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\bin\Debug\add.exe
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\bin\Debug\add.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\obj\Debug\add.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\obj\Debug\add.exe
+c:\users\elcot\documents\visual studio 2012\Projects\add\add\obj\Debug\add.pdb

@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Leetcode\Leetcode\bin\Debug\Leetcode.exe.config
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Leetcode\Leetcode\bin\Debug\Leetcode.exe
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Leetcode\Leetcode\bin\Debug\Leetcode.pdb
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Leetcode\Leetcode\obj\Debug\Leetcode.csprojResolveAssemblyReference.cache
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Leetcode\Leetcode\obj\Debug\Leetcode.exe
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Leetcode\Leetcode\obj\Debug\Leetcode.pdb

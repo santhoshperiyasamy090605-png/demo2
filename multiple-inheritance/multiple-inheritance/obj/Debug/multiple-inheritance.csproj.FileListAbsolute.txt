@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\multiple-inheritance\multiple-inheritance\bin\Debug\multiple-inheritance.exe.config
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\multiple-inheritance\multiple-inheritance\obj\Debug\multiple-inheritance.csprojResolveAssemblyReference.cache
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\multiple-inheritance\multiple-inheritance\bin\Debug\multiple-inheritance.exe
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\multiple-inheritance\multiple-inheritance\bin\Debug\multiple-inheritance.pdb
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\multiple-inheritance\multiple-inheritance\obj\Debug\multiple-inheritance.exe
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\multiple-inheritance\multiple-inheritance\obj\Debug\multiple-inheritance.pdb

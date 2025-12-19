@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\bin\Debug\Array_demo.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\obj\Debug\Array_demo.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\obj\Debug\Array_demo.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\bin\Debug\Array_demo.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\bin\Debug\Array_demo.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Array_demo\Array_demo\obj\Debug\Array_demo.csprojResolveAssemblyReference.cache

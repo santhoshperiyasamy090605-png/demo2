@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\bin\Debug\MyProject.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\bin\Debug\MyProject.exe
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\bin\Debug\MyProject.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\obj\Debug\MyProject.exe
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\obj\Debug\MyProject.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\MyProject\MyProject\obj\Debug\MyProject.csprojResolveAssemblyReference.cache

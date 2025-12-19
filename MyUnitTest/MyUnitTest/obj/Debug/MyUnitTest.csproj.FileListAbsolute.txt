@@ -1,0 +1,5 @@
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\MyUnitTest\bin\Debug\MyUnitTest.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\MyUnitTest\bin\Debug\MyUnitTest.exe
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\MyUnitTest\bin\Debug\MyUnitTest.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\MyUnitTest\obj\Debug\MyUnitTest.exe
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\MyUnitTest\obj\Debug\MyUnitTest.pdb

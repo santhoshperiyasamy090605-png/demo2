@@ -1,0 +1,9 @@
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\bin\Debug\petrol.demo2.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\bin\Debug\petrol.demo2.exe
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\bin\Debug\petrol.demo2.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.Form1.resources
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.Properties.Resources.resources
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.csproj.GenerateResource.Cache
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.exe
+c:\users\elcot\documents\visual studio 2012\Projects\petrol.demo2\petrol.demo2\obj\Debug\petrol.demo2.pdb

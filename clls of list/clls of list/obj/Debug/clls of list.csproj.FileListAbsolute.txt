@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\bin\Debug\clls of list.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\bin\Debug\clls of list.exe
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\bin\Debug\clls of list.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\obj\Debug\clls of list.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\obj\Debug\clls of list.exe
+c:\users\elcot\documents\visual studio 2012\Projects\clls of list\clls of list\obj\Debug\clls of list.pdb

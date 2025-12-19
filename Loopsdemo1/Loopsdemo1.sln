@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loopsdemo1", "Loopsdemo1\Loopsdemo1.csproj", "{DB511142-B031-411A-BB5B-6B7A63F0AB1A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB511142-B031-411A-BB5B-6B7A63F0AB1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB511142-B031-411A-BB5B-6B7A63F0AB1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB511142-B031-411A-BB5B-6B7A63F0AB1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB511142-B031-411A-BB5B-6B7A63F0AB1A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

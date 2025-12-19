@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\bin\Debug\Conditionsdemo1.exe.config
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\bin\Debug\Conditionsdemo1.exe
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\bin\Debug\Conditionsdemo1.pdb
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\obj\Debug\Conditionsdemo1.csprojResolveAssemblyReference.cache
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\obj\Debug\Conditionsdemo1.exe
+C:\Users\ELCOT\Documents\Visual Studio 2012\Projects\Conditionsdemo1\Conditionsdemo1\obj\Debug\Conditionsdemo1.pdb

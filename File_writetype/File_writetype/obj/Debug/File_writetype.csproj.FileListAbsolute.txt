@@ -1,0 +1,5 @@
+c:\users\elcot\documents\visual studio 2012\Projects\File_writetype\File_writetype\bin\Debug\File_writetype.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\File_writetype\File_writetype\bin\Debug\File_writetype.exe
+c:\users\elcot\documents\visual studio 2012\Projects\File_writetype\File_writetype\bin\Debug\File_writetype.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\File_writetype\File_writetype\obj\Debug\File_writetype.exe
+c:\users\elcot\documents\visual studio 2012\Projects\File_writetype\File_writetype\obj\Debug\File_writetype.pdb

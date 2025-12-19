@@ -1,0 +1,1 @@
+c:\users\elcot\documents\visual studio 2012\Projects\MyUnitTest\Myproject\obj\Debug\Myproject.csprojResolveAssemblyReference.cache

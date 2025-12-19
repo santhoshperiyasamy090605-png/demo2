@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\bin\Debug\Encapsulation.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\obj\Debug\Encapsulation.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Encapsulation\Encapsulation\obj\Debug\Encapsulation.pdb

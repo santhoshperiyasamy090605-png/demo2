@@ -1,0 +1,5 @@
+c:\users\elcot\documents\visual studio 2012\Projects\File_read\File_read\bin\Debug\File_read.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\File_read\File_read\bin\Debug\File_read.exe
+c:\users\elcot\documents\visual studio 2012\Projects\File_read\File_read\bin\Debug\File_read.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\File_read\File_read\obj\Debug\File_read.exe
+c:\users\elcot\documents\visual studio 2012\Projects\File_read\File_read\obj\Debug\File_read.pdb

@@ -1,0 +1,9 @@
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\bin\Debug\demo1.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\bin\Debug\demo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\bin\Debug\demo1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.Form1.resources
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.Properties.Resources.resources
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.csproj.GenerateResource.Cache
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\demo1\demo1\obj\Debug\demo1.pdb

@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\bin\Debug\Loopsdemo1.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\bin\Debug\Loopsdemo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\bin\Debug\Loopsdemo1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\obj\Debug\Loopsdemo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\obj\Debug\Loopsdemo1.pdb
+C:\Users\ELCOT\documents\visual studio 2012\Projects\Loopsdemo1\Loopsdemo1\obj\Debug\Loopsdemo1.csprojResolveAssemblyReference.cache

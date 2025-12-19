@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "clls of list", "clls of list\clls of list.csproj", "{771AB1D8-7831-4A9C-958E-941C0067DA48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{771AB1D8-7831-4A9C-958E-941C0067DA48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{771AB1D8-7831-4A9C-958E-941C0067DA48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{771AB1D8-7831-4A9C-958E-941C0067DA48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{771AB1D8-7831-4A9C-958E-941C0067DA48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

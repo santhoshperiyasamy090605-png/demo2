@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\bin\Debug\collections of  class.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\bin\Debug\collections of  class.exe
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\bin\Debug\collections of  class.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\obj\Debug\collections of  class.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\obj\Debug\collections of  class.exe
+c:\users\elcot\documents\visual studio 2012\Projects\collections of  class\collections of  class\obj\Debug\collections of  class.pdb

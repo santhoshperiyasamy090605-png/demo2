@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\bin\Debug\sorted.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\bin\Debug\sorted.exe
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\bin\Debug\sorted.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\obj\Debug\sorted.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\obj\Debug\sorted.exe
+c:\users\elcot\documents\visual studio 2012\Projects\sorted\sorted\obj\Debug\sorted.pdb

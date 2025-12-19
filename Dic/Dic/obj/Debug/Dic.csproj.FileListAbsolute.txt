@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\bin\Debug\Dic.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\bin\Debug\Dic.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\bin\Debug\Dic.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\obj\Debug\Dic.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\obj\Debug\Dic.exe
+c:\users\elcot\documents\visual studio 2012\Projects\Dic\Dic\obj\Debug\Dic.pdb

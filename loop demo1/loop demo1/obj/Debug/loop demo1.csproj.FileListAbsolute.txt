@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\bin\Debug\loop demo1.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\bin\Debug\loop demo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\bin\Debug\loop demo1.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\obj\Debug\loop demo1.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\obj\Debug\loop demo1.exe
+c:\users\elcot\documents\visual studio 2012\Projects\loop demo1\loop demo1\obj\Debug\loop demo1.pdb

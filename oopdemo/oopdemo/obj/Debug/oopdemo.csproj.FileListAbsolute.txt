@@ -1,0 +1,6 @@
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\bin\Debug\oopdemo.exe.config
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\bin\Debug\oopdemo.exe
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\bin\Debug\oopdemo.pdb
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\obj\Debug\oopdemo.csprojResolveAssemblyReference.cache
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\obj\Debug\oopdemo.exe
+c:\users\elcot\documents\visual studio 2012\Projects\oopdemo\oopdemo\obj\Debug\oopdemo.pdb
